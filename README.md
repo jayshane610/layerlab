@@ -4,6 +4,10 @@
 
 Explore how Bambu Lab filaments, print orientation, walls and infill affect the strength of a 3D print. Start with a sample part or open your own STL. Click the model to place supports and apply force, weight, twist or bending.
 
+[![LayerLab showing a PLA bar bending under a 170 N load, with the weakest point marked near the support and six infill patterns compared below.](assets/layerlab-simulator.png)](https://jayshane610.github.io/layerlab/)
+
+*At 170 N, the model predicts 9.5 mm of movement. The view magnifies the bend 5×.*
+
 ## Try a first test
 
 1. Start with the default bar and select **Load until it breaks**. Watch where the part fails and note the break load.
